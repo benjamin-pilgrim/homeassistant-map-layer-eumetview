@@ -1,0 +1,12 @@
+{
+  "domain": "map_layer_eumetview",
+  "name": "Map Layer EUMETView",
+  "dependencies": ["map_layer"],
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/benjamin-pilgrim/homeassistant-map-layer-eumetview",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/benjamin-pilgrim/homeassistant-map-layer-eumetview/issues",
+  "requirements": [],
+  "version": "0.0.1"
+}
